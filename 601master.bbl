@@ -1,4 +1,4 @@
-\begin{thebibliography}{98}
+\begin{thebibliography}{90}
 \expandafter\ifx\csname natexlab\endcsname\relax\def\natexlab#1{#1}\fi
 \expandafter\ifx\csname url\endcsname\relax
   \def\url#1{{\tt #1}}\fi
@@ -108,11 +108,6 @@ Chomsky, Noam. 2000.
 Chomsky, Noam. 2001.
 \newblock Derivation by phase.
 \newblock In {\em Ken {H}ale: A life in linguistics\/}, ed. Michael Kenstowicz, 1--52. Cambridge, Massachusetts: MIT Press.
-
-\bibitem[{Chomsky and Lasnik(1993)}]{Chomsky:1993}
-Chomsky, Noam, and Howard Lasnik. 1993.
-\newblock Principles and parameter theory.
-\newblock In {\em Syntax: an international handbook of contemporary research\/}, ed. Arnim von Stechow, W.~Sternefeld, and T.~Vennemann, 506--569. Berlin: Walter de Gruyter.
 
 \bibitem[{Chung and Ladusaw(2004)}]{Chung:2004a}
 Chung, Sandra, and William~A. Ladusaw. 2004.
@@ -329,16 +324,6 @@ Levin, Beth, and Malka Rappaport. 1986.
 \newblock The formation of adjectival passives.
 \newblock {\em Linguistic Inquiry\/} 17:623--661.
 
-\bibitem[{Martin(1992)}]{Martin:1992}
-Martin, Roger. 1992.
-\newblock On the distribution and case features of {PRO}.
-\newblock Doctoral Dissertation, University of Connecticut, Storrs, University of Connecticut, Storrs.
-
-\bibitem[{Martin(2001)}]{Martin:2001}
-Martin, Roger. 2001.
-\newblock Null case and the distribution of {PRO}.
-\newblock {\em Linguistic Inquiry\/} 32:141--166.
-
 \bibitem[{McCawley(1970)}]{McCawley:1968a}
 McCawley, James~D. 1970.
 \newblock English as a {VSO} language.
@@ -384,25 +369,10 @@ Perlmutter, David~M., and Carol Rosen. 1984.
 \newblock {\em Studies in relational grammar 2\/}.
 \newblock Chicago, Illinois: The University of Chicago Press.
 
-\bibitem[{Pires(2001)}]{Pires:2001}
-Pires, Acrisio. 2001.
-\newblock Clausal and {TP}-defective gerunds: control without tense.
-\newblock In {\em North East Linguistic Society\/}, ed. Minjoo Kim and Uri Strauss, 390--406. Georgetown University: GLSA.
-
-\bibitem[{Pires(2006)}]{Pires:2006}
-Pires, Acrisio. 2006.
-\newblock {\em The {M}inimalist syntax of {D}efective {D}omains\/}.
-\newblock Amsterdam/Philadelphia: John Benjamins Publishing Company.
-
 \bibitem[{Poole(2017)}]{Poole:2017}
 Poole, Ethan. 2017.
 \newblock Movement and the semantic type of traces.
 \newblock Doctoral Dissertation, University of Massachusetts at Amherst.
-
-\bibitem[{Postal(1974)}]{Postal:1974}
-Postal, Paul. 1974.
-\newblock {\em On raising\/}.
-\newblock Cambridge, Massachusetts: MIT Press.
 
 \bibitem[{Reinhart(1976)}]{Reinhart:1976}
 Reinhart, Tanya. 1976.
@@ -434,11 +404,6 @@ Rothstein, Susan. 2004.
 \newblock {\em Structuring events\/}.
 \newblock Blackwell Publishing.
 
-\bibitem[{Roussou(2001)}]{Roussou:2001}
-Roussou, Anna. 2001.
-\newblock Control and raising in and out of subjunctive complements.
-\newblock In {\em Comparative syntax of {B}alkan languages\/}, ed. Mar{\'\i}a Luisa~Rivero and Angela Ralli, 74--104. Oxford: Oxford University Press.
-
 \bibitem[{Sigur{\dh}sson(1991)}]{Sigurdhsson:1991}
 Sigur{\dh}sson, Halld{\'o}r~{\'A}rmann. 1991.
 \newblock Icelandic case-marked {PRO} and the licensing of lexical arguments.
@@ -463,11 +428,6 @@ Stowell, Tim. 1978.
 Stowell, Timothy. 1981.
 \newblock Origins of phrase structure.
 \newblock Doctoral Dissertation, Massachusetts Institute of Technology.
-
-\bibitem[{Terzi(1992)}]{Terzi:1992}
-Terzi, Arhonto. 1992.
-\newblock {PRO} and obviation in modern {G}reek subjunctives.
-\newblock In {\em The Proceedings of the Tenth West Coast Conference on Formal Linguistics\/}, ed. Dawn Bates, 471--482. Stanford, California: Center for the Study of Language and Information.
 
 \bibitem[{Wasow(1977)}]{Wasow:1977}
 Wasow, Tom. 1977.

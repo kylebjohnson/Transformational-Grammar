@@ -1,4 +1,4 @@
-%!TEX root = /Users/kbj/Library/CloudStorage/Dropbox/TransformationalGrammar/601master.tex
+%!TEX root = /Users/kbj/Books/TransformationalGrammar/601master.tex
 \setcounter{chapter}{2}
 \chapter{Positioning Arguments}
 \label{ch:positargs}
@@ -282,6 +282,7 @@ This revision will handle the cases we've just seen, if it can be wedded to some
 This is not the direction usually taken, however, and I will show you why in the next section. We have to learn about another construction type for the problems attendant with (\ref{ex3:revised}) to become visible. The solution usually taken involves a more involved modification to the grammar, one that is a bit of overkill for the problems we are now facing. But, as we shall see, this modification handles a large range of additional cases; there is an independent need for the modification I am about to develop. The leading idea behind this modification to our grammar is that the DPs and CPs that we see in the positions that the Projection Principle and Case filter predict they should not be are \underline{also} in the positions that the Projection Principle and Case filter predict they are. Or, putting it differently, in these examples there is a violation of Contiguity. The DPs and CPs that are in the ``wrong'' positions are actually in the right positions syntactically, but they are spoken in a position different than where Contiguity says they should be. We will see many cases of this type. Our evidence about the phrase structure that comes from the semantics is at odds with the strings that those phrases produce. We are going to need a general model of such cases.
 
 One popular way of capturing what's happening in such cases is to let a single sentence get mapped onto not just one parse, but a set of parses. This set of parses can differ with respect to where one, or more, phrases are positioned. The linearization algorithm, and so Contiguity, sees only one of those parses, but the syntax and semantics can see the others. The picture is~(\ref{ex3:der1s}).
+\pagebreak
 \begin{exe}
 	\raggedright
 	\ex \label{ex3:der1s} 
@@ -1425,7 +1426,7 @@ We will look closer at the details of this rule later, but an initial formulatio
 	\ex \label{ex3:whmove} Wh Movement\\
 	Move a wh-phrase to a Specifier of CP.
 \end{exe}
-\pagebreak
+% \pagebreak
 This produces a derivation for (\ref{ex3:whmove1}a) like that shown in~(\ref{ex3:whmoved}).%
 %
 \marginnote[0pt]{One of the peculiarities of CPs that make questions in English is that there is no obvious word in \obar{C} position. We will return to this mystery in a couple of chapters.}%
@@ -1507,7 +1508,7 @@ Now, to see that Wh Movement is also subject to (\ref{ex3:ccommgen}), consider t
 \draw[->,>=stealth', ultra thin, gray] (trace) to[out=west,in=south west] node[pos=0.75,xshift=10mm]{} (binder);
 \end{forest}
 \end{exe}
-\pagebreak
+% \pagebreak
 Complex NP Shift also obeys (\ref{ex3:ccommgen}), as the ungrammaticality of (\ref{ex3:nonccom2}) demonstrates.
 \begin{exe}
 \ex[*]{\label{ex3:nonccom2} That Ethan stood every silly boy bothered.}
@@ -1631,7 +1632,7 @@ Imagine that the semantic connection between \emph{all} and the DP it combines w
 This D-structure yields the S-structure representation for (\ref{ex3:qflsem1}) when Argument movement relocates the entire QP \emph{all the kids} into the Specifier of IP. It yields the S-structure for (\ref{ex3:qfloat1}) when Argument movement applies to just the DP part of this QP, leaving the quantifier behind, as in (\ref{ex3:qfloat1d}).
 \begin{exe}
 \ex \label{ex3:qfloat1d} 
-\footnotesize
+\small
 \begin{forest}
 [IP
 	[DP [the kids, roof, name=binder]]
@@ -1655,6 +1656,7 @@ This D-structure yields the S-structure representation for (\ref{ex3:qflsem1}) w
 \draw[->,>=stealth', ultra thin, gray] (trace) to[out=south,in=south, looseness=2.2] node[pos=0.75,xshift=10mm]{} (binder);
 \end{forest}
 \end{exe}
+\vspace*{-15pt}
 
 There's a popular alternative to Sportiche's account which you should keep in mind. I'll introduce it now, and offer a problem for it, but keep it at hand because it may begin to look more appealing when we discover some of the problems for Sportiche's analysis. This alternative collapses the conditions on so-called ``subject oriented'' (see \citealt{Jackendoff:1972}) adverbs with those of Q-float. Note that these adverbs have a distribution very much like floated quantifiers.
 \begin{fullwidth}
@@ -1716,7 +1718,6 @@ Guisti argues that this can be related to the fact that definite objects in Dutc
 	\ex[]{\gll St\'udentarnir lasu greinina ekki.\\ students-the read articles-the not\\ `The students didn't read the articles.' \hspace*{\fill} (Icelandic)}
 	\end{xlist}
 \hspace*{\fill} \citep[(2): 136, (22a): 144, (13): 141]{Giusti:1990b}\hspace*{.5in}
-\pagebreak
 	\ex \label{ex3:48}
 	\begin{xlist}
 	\ex[*]{The teacher has praised the children not.}
@@ -1948,8 +1949,7 @@ Despite the lack of a complementizer, there is some evidence that control infini
 \end{exe}
 Recall that wh-phrases are moved into the Specifier of CP by Wh movement. We should conclude, then, that the infinitives in (\ref{ex3:conquest}) are CPs. And in these very contexts, the complementizer \emph{whether} is, as expected, also possible as (\ref{ex3:conquest2}) shows.
 
-In many, not too distantly related, languages, even the non-question form of a control infinitive comes with a complementizer. Icelandic is a particularly clear example of this. It has subject and object control infinitives that closely resemble those of English. And yet these control infinitives appear with the same complementizer that is found in finite clauses in Icelandic: \emph{a\dh}.
-\pagebreak
+In many, not too distantly related, languages, even the non-question form of a control infinitive comes with a complementizer. Icelandic is a particularly clear example of this. It has subject and object control infinitives that closely resemble those of English. And yet these control infinitives appear with the same complementizer that is found in finite clauses in Icelandic:~\emph{a\dh}.
 \begin{exe}
 \ex \label{ex3:icecon} \gll Mar\'ia lofa{\dh}i \textbf{a{\dh}} lesa b\'okina. \\ Mary promised that read {the book}\\ `Mary promised to read the book.'
 \sn \emph{compare:}
@@ -1957,7 +1957,7 @@ In many, not too distantly related, languages, even the non-question form of a c
 \end{exe}
 We should conclude, then, that a control infinitive can be a CP.
 
-By contrast, the same kind of evidence regarding raising infinitives suggests that they are never CPs. There are no known examples of raising infinitives that have the syntax of questions.
+By contrast, the same kind of evidence regarding raising infinitives suggests that they aren't CPs. There are no known examples of raising infinitives that have the syntax of questions.
 \begin{exe}
 \ex \label{ex3:nowhraise} 
 \begin{xlist}
@@ -2011,9 +2011,9 @@ Hypothesis 2 is that the forces responsible for the existence of (\ref{ex3:infma
 \end{exe}
 It seems difficult to avoid a conclusion like (\ref{ex3:nullc}) under hypothesis~2. Hypothesis~2 is likely to require, then, that words can be silent. It must credit the child with the ability to detect the existence of silent words in a sentence.
 
-So we have before us two alternatives. English does not conform to the mapping in (\ref{ex3:infmap}) and the forces that are responsible for (\ref{ex3:infmap}) can vary in ways that are detectable by children acquiring English. Or, English does conform to the mapping in (\ref{ex3:infmap}) but has a silent infinitival complementizer, and the existence of this silent complementizer is detectable by children learning English. Framing the analysis of English infinitives in this way allows us to make decisions based on criteria of language acquisition. If the forces behind (\ref{ex3:infmap}) turn out to be too distant from the information available to a child, then we can conclude that they cannot vary in detectable ways and we're stuck with hypothesis~2. If, by contrast, the existence of words in a sentence cannot be detected without their phonetic manifestation, then we're stuck with hypothesis~1. Hypothesis~2 is, perhaps, the most popular in the subsequent literature. One way of ensuring that the silent complementizer is detectable to the language-acquiring child is to elevate the mapping in (\ref{ex3:infmap}) to a language universal. If the child can rely on (\ref{ex3:infmap}), then it can deduce that there is a silent complementizer in the declarative control infinitives of English. Let's adopt hypothesis~2 as our working hypothesis as well.
+So we have before us two alternatives. English does not conform to the mapping in (\ref{ex3:infmap}) and the forces that are responsible for (\ref{ex3:infmap}) can vary in ways that are detectable by children acquiring English. Or, English does conform to the mapping in (\ref{ex3:infmap}) but has a silent infinitival complementizer, and the existence of this silent complementizer is detectable by children learning English. Framing the analysis of English infinitives in this way allows us to make decisions based on criteria of language acquisition. If the forces behind (\ref{ex3:infmap}) turn out to be too distant from the information available to a child, then we can conclude that they cannot vary in detectable ways and we're stuck with hypothesis~2. If, by contrast, the existence of words in a sentence cannot be detected without their phonetic manifestation, then we're stuck with hypothesis~1. Hypothesis~2 is, perhaps, the most popular in the literature we'll review in this book. One way of ensuring that the silent complementizer is detectable to the language-acquiring child is to elevate the mapping in (\ref{ex3:infmap}) to a force that guides acquisition. If a language learner defaults to (\ref{ex3:infmap}), then it can deduce that there is a silent complementizer in the declarative control infinitives of English. Let's adopt hypothesis~2.
 
-Before leaving the question of whether infinitives are CPs or not, we should look at one last ``kind'' of infinitive. Some predicates that take control infinitives as objects can take an infinitive which does have an overt complementizer, and in which the subject argument is visible inside the infinitive. Some examples of these predicates and the two types of infinitives they can combine with, are given in~(\ref{ex3:forto}).
+Before leaving the question of whether infinitives are CPs or not, we should look at one last kind of infinitive. Some predicates that take control infinitives as objects can take an infinitive which does have an overt complementizer, and in which the subject argument is visible inside the infinitive. Some examples of these predicates and the two types of infinitives they can combine with, are given in~(\ref{ex3:forto}).
 \begin{exe}
 \ex \label{ex3:forto} 
 \begin{xlist}
@@ -2044,6 +2044,7 @@ Moreover, the \emph{for} that comes with these infinitives has a property that n
 	\end{xlist}
 \end{exe}
 This is also possible for the \emph{for} of those infinitives that are objects to verbs, as (\ref{ex3:delto}) shows.
+\pagebreak
 \begin{exe}
 \ex \label{ex3:delto} 
 \begin{xlist}
@@ -2104,7 +2105,10 @@ Let's return now to how control infinitives express their arguments. In the case
 \end{exe}
 An instance of object control, like that in (\ref{ex3:movecon2}) could have the derivation indicated.
 \begin{exe}
-\ex \label{ex3:movecon2} Shai told Florian to sing.\marginnote[10pt]{If this turns out to be correct, then we will either have to change the restriction on movement that prohibits movement to a non-c-commanding position, or we will have to jettison the view that phrases have no more than two daughters. With these two assumptions, the movement, as indicated here violates the c-command requirement.}
+\ex \label{ex3:movecon2} Shai told Florian to sing.%
+%
+\marginnote[10pt]{If this turns out to be correct, then we will either have to change the restriction on movement that prohibits movement to a non-c-commanding position, or we will have to jettison the view that phrases have no more than two daughters. With these two assumptions, the movement, as indicated here violates the c-command requirement.}%
+%
 \ex \label{ex3:movecon2d}
 \small
 \begin{forest}
@@ -2139,7 +2143,7 @@ An instance of object control, like that in (\ref{ex3:movecon2}) could have the 
 \end{forest}
 \vspace*{-5pt}
 \end{exe}
-These derivations differ from the ones we've posited up to now for Argument movement in that they move arguments into \mbox{$\theta$-marked} positions. If this is the correct account of control infinitives, then, we should adjust our definition of D-structure as the sole parse in a derivation that gets semantically inter-preted. That definition prevents a θ-marked position from being empty at D-structure, and also prevents an argument from gaining a θ-role by moving into a θ-marked position. But if we were to make it possible, somehow, to let parses in a derivation other than the D-structure be semantically interpreted, we would have a transparent account of the Control relation. We would also provide an account for how control infinitives satisfy the EPP and that part of the Theta Criterion that requires every \mbox{$\theta$-role} to be assigned to an argument. On this view, the Control relation is just the one established by Argument movement between an argument and its \mbox{$\theta$-marked} position. This view of the Control relation is offered in \citet{Hornstein:1999} and its consequences explored in \citet{Hornstein:2000} and \citet{Boeckx:2003a,Boeckx:2004b,Boeckx:2006c,Boeckx:2006b}.
+These derivations differ from the ones we've posited up to now in allowing a D-structure parse to have a $\theta$-marked position that isn't occupied by the argument that gets that $\theta$-role. If this is the correct account of control infinitives, then, we should adjust our definition of D-structure as the sole parse in a derivation that gets semantically interpreted. That definition prevents a $\theta$-marked position from being empty at D-structure, and also prevents an argument from gaining a θ-role by moving into a θ-marked position. But if we were to make it possible, somehow, to let parses in a derivation other than the D-structure be semantically interpreted, we would have a transparent account of the Control relation. We would also provide an account for how control infinitives satisfy the EPP and that part of the Theta Criterion that requires every \mbox{$\theta$-role} to be assigned to an argument. On this view, the Control relation is just the one established by Argument movement between an argument and its \mbox{$\theta$-marked} position. This view of the Control relation is offered in \citet{Hornstein:1999} and its consequences explored in \citet{Hornstein:2000} and \citet{Boeckx:2003a,Boeckx:2004b,Boeckx:2006c,Boeckx:2006b}.
 
 There are circumstances where control infinitives do not involve control, however; in these circumstances the subject argument is not an argument expressed elsewhere. This is the case when, for instance, the verbs taking a control infinitive are passivized, as in (\ref{ex3:noc1}).
 \begin{exe}
@@ -2150,7 +2154,7 @@ There are circumstances where control infinitives do not involve control, howeve
 	\ex To be honest should be promised in a wedding vow.
 \end{xlist}
 \end{exe}
-In fact, whenever a control infinitive stands in subject position, its understood subject does not have to be an argument found elsewhere; (\ref{ex3:noc2}) provides some other examples.\enlargethispage*{20pt}
+In fact, whenever a control infinitive stands in subject position, its understood subject does not have to be an argument found elsewhere; (\ref{ex3:noc2}) provides some other examples.%\enlargethispage*{20pt}
 \begin{exe}
 \ex \label{ex3:noc2} 
 \begin{xlist}
@@ -2160,13 +2164,16 @@ In fact, whenever a control infinitive stands in subject position, its understoo
 	\ex To be the largest prime number is to be very large indeed.
 \end{xlist}
 \end{exe}
-In these examples the subject of the infinitive is understood to have a meaning close to that which \emph{one} gets in sentences like (\ref{ex3:exone}), as can be appreciated by comparing this example to (\ref{ex3:noc2durian}).\marginnote[0pt]{There is a subtle, and indescribable, difference in the meanings of (\ref{ex3:exone}) and (\ref{ex3:noc2durian}), but it doesn't seem to me that this difference resides in the meaning of the subjects.}
+In these examples the subject of the infinitive is understood to have a meaning close to that which \emph{one} gets in sentences like (\ref{ex3:exone}), as can be appreciated by comparing this example to (\ref{ex3:noc2durian}).%
+%
+\marginnote[0pt]{There is a subtle, and indescribable, difference in the meanings of (\ref{ex3:exone}) and (\ref{ex3:noc2durian}), but it doesn't seem to me that this difference resides in the meaning of the subjects.}%
+%
 \begin{exe}
 \ex \label{ex3:exone} For one to eat natto shouldn't be possible.
 \end{exe}
-The understood subject of these infinitives is said to be ``arbitrary.'' 
+The understood subject of these infinitives I will say gets an ``indefinite'' interpretation.
 
-In (\ref{ex3:noc1}) and (\ref{ex3:noc2}) there is no argument that could be the understood subject of the infinitive and so it is easy to see that it must get another meaning. But there are also examples where a potential controlling argument is present and yet an arbitrary reading for the understood subject of the infinitive is available. That is the case for the subject argument in the examples in (\ref{ex3:noc3}), for example, which may all have the same arbitrary interpretation that is found in~(\ref{ex3:noc2}).
+In (\ref{ex3:noc1}) and (\ref{ex3:noc2}) there is no argument that could be the understood subject of the infinitive and so it is easy to see that it must get another meaning. But there are also examples where a potential controlling argument is present and yet an indefinite reading for the understood subject of the infinitive is available. That is the case for the subject argument in the examples in (\ref{ex3:noc3}), for example, which may all have the same indefinite interpretation that is found in~(\ref{ex3:noc2}).
 \begin{exe}
 \ex \label{ex3:noc3} 
 \begin{xlist}
@@ -2176,7 +2183,7 @@ In (\ref{ex3:noc1}) and (\ref{ex3:noc2}) there is no argument that could be the 
 	\ex Jill knew that to be the largest prime number is to be very large indeed.
 \end{xlist}
 \end{exe}
-When the infinitive is a question, it may also sometimes support an arbitrary interpretation for its understood subject, as in (\ref{ex3:noc4}).
+When the infinitive is a question, it may also sometimes support an indefinite interpretation for its understood subject, as in (\ref{ex3:noc4}).
 \begin{exe}
 \ex \label{ex3:noc4} 
 \begin{xlist}
@@ -2185,7 +2192,7 @@ When the infinitive is a question, it may also sometimes support an arbitrary in
 	\ex Julie decided where to put the \emph{Dicentra}.
 \end{xlist}
 \end{exe}
-These can get interpretations roughly parallel to those in (\ref{ex3:noc4a}), in which the subject is arbitrary.
+These can get interpretations roughly parallel to those in (\ref{ex3:noc4a}), in which the subject in indefinite.
 \begin{exe}
 \ex \label{ex3:noc4a} 
 \begin{xlist}
@@ -2194,15 +2201,15 @@ These can get interpretations roughly parallel to those in (\ref{ex3:noc4a}), in
 	\ex Julie decided where one should put the \emph{Dicentra}.
 \end{xlist}
 \end{exe}
-The precise conditions under which the arbitrary interpretation are available are imperfectly understood. See \citet{Williams:1980,Williams:1989} and \citet{Landau:2004} for some ideas.
+The precise conditions under which the indefinite interpretation is available are imperfectly understood. See \citet{Williams:1980,Williams:1989} and \citet{Landau:2004} for some ideas.
 
-Control infinitives with an arbitrary reading pose the same problem for the EPP and Theta Criterion that normal control infinitives do. They seem to violate the EPP---there is nothing in the Specifier of their IP---and because the \mbox{$\theta$-role} normally assigned to the subject has no argument to bear it, they seem to violate the Theta Criterion as well. Moreover, just like normal control infinitives, they are ungrammatical if there is no \mbox{$\theta$-role} for a subject argument, as (\ref{ex3:noctc1}) shows.
+Control infinitives with an indefinite reading pose the same problem for the EPP and Theta Criterion that normal control infinitives do. They seem to violate the EPP---there is nothing in the Specifier of their IP---and because the \mbox{$\theta$-role} normally assigned to the subject has no argument to bear it, they seem to violate the Theta Criterion as well. Moreover, just like normal control infinitives, they are ungrammatical if there is no \mbox{$\theta$-role} for a subject argument, as (\ref{ex3:noctc1}) shows.
 \begin{exe}
 \ex[*]{ \label{ex3:noctc1} To seem that pigs fly is worrisome.\\ \emph{compare:} For it to seem that pigs fly is worrisome.}
 \end{exe}
-Just as for normal control infinitives, then, these facts taken together suggest that there is a subject argument present in these infinitives. If such an argument is present, then the EPP and Theta Criterion could be maintained. Moreover, the ungrammaticality of examples like (\ref{ex3:noctc1}) would be explained: if there is a subject argument, then the Theta Criterion requires that there also be a \mbox{$\theta$-role} assigned to it. In these cases, however, this alleged subject argument cannot be found in some unexpected position. We cannot here finger the controller as that argument because there is no controller. 
+Just as for normal control infinitives, then, these facts taken together suggest that there is a subject argument present in these infinitives, despite appearances. If such an argument is present, then the EPP and Theta Criterion could be maintained. Moreover, the ungrammaticality of examples like (\ref{ex3:noctc1}) would be explained: if there is a subject argument, then the Theta Criterion requires that there also be a \mbox{$\theta$-role} assigned to it. In these cases, however, this alleged subject argument cannot be found in some unexpected position. We cannot here finger the controller as that argument because there is no controller. 
 
-A common reaction, and the one I shall adopt, is that there is a subject argument syntactically present in these examples but that it is silent.\marginnote[0pt]{For an approach that does not countenance a silent subject, see \citet{Chierchia:1984}.} This argument is indicated by putting ``\textsc{pro}'' in the position our syntax suggests it should be. The representation for (\ref{ex3:noc2durian}), then, would be (\ref{ex3:noc2duriant}).
+A common reaction, and the one I shall adopt, is that there is a subject argument syntactically present in these examples but that it is silent.\marginnote[0pt]{For an approach that does not countenance a silent subject, see \citet{Chierchia:1984}.} This argument is indicated by putting ``\textsc{pro}'' in the position our syntax suggests the silent argument should be. The representation for (\ref{ex3:noc2durian}), then, would be (\ref{ex3:noc2duriant}).
 \begin{exe}
 \ex \label{ex3:noc2duriant} 
 \small
@@ -2238,7 +2245,7 @@ A common reaction, and the one I shall adopt, is that there is a subject argumen
 \end{exe}
 I've decided that this infinitival clause is a CP with a silent complementizer, represented here with ``e.'' I've also shown \textsc{pro} moving from the position that the external \mbox{$\theta$-role} is assigned to, Specifier of VP, to the Specifier of IP where it satisfies the EPP. I also show the infinitival CP itself moving from Specifier of AP into Specifier of IP; this claims that the infinitival gets an external \mbox{$\theta$-role} from \emph{possible} and moves in order to satisfy the EPP. 
 
-We can think of \textsc{pro} as being a kind of pronoun (hence its name), maybe along the lines of a silent \emph{one}. Of course, if the grammar of English includes a silent pronoun, then where it can be must be heavily constrained. Otherwise, sentences such as (\ref{ex3:proth}) should be grammatical, with Theta Criterion satisfied by the presence of \textsc{pro} in subject position or object of preposition.
+We can think of \textsc{pro} as being a kind of pronoun (hence its name), maybe along the lines of a silent \emph{one}. Of course, if the grammar of English includes a silent pronoun, then where it can be must be heavily constrained. Otherwise, sentences such as (\ref{ex3:proth}) should be grammatical, with the Theta Criterion satisfied by the presence of \textsc{pro} in subject position or the complement of preposition position.
 \begin{exe}
 \ex \label{ex3:proth} 
 \begin{xlist}
@@ -2248,7 +2255,7 @@ We can think of \textsc{pro} as being a kind of pronoun (hence its name), maybe 
 \end{exe}
 The problem of restricting \textsc{pro}'s distribution remains unsolved. In fact, the question of where \textsc{pro} can be is still controversial. There is no controversy over the question of whether \textsc{pro} can be found in complement positions; it seems clear that it cannot. And it also seems clear that \textsc{pro} cannot be in subject position of finite clauses, at least not in English. But it's not clear yet in which non-finite clauses \textsc{pro} can be a subject.
 
-Perhaps the most popular view presently is that \textsc{pro} can stand as subject to any control infinitive, not just those that get an arbitrary interpretation. On this view, the Control it induces does not reduce to a special instance of Argument Movement, but is instead an interpretation that \textsc{pro} can receive. The representation for sentences involving Control would not be as indicated in (\ref{ex3:movecon1}) and (\ref{ex3:movecon2}), but would instead include \textsc{pro}, as in (\ref{ex3:procon1d}) and (\ref{ex3:procon2d}).
+Perhaps the most popular view presently is that \textsc{pro} can stand as subject to any control infinitive, not just those that get an indefinite interpretation. On this view, the Control it induces does not reduce to a special instance of Argument Movement, but is instead an interpretation that \textsc{pro} receives. The representation for sentences involving Control would not be as indicated in (\ref{ex3:movecon1}) and (\ref{ex3:movecon2}), but would instead include \textsc{pro}, as in (\ref{ex3:procon1d}) and~(\ref{ex3:procon2d}).
 \begin{exe}
 \ex \label{ex3:procon1d} Shai tried to sing.
 \hspace*{15pt}
@@ -2334,11 +2341,11 @@ The \textsc{pro} Restriction describes something that is peculiar to the placeme
 
 To this point, Argument movement has been invoked in situations where a DP is \mbox{$\theta$-marked} in a position that is not Case marked. Because argument DPs must be both Case marked and receive a \mbox{$\theta$-role}, there will be no single parse that can satisfy both of these conditions in such a case. Argument movement therefore produces a series of parses: one of which will satisfy the Theta Criterion and Projection Principle and another one of which will satisfy the Case filter. I have expressed the Theta Criterion and Projection Principle as well-formedness conditions on D-structures, and the Case filter as a well-formedness condition on derivations. This places certain conditions on how Argument movement will arise because it imposes requirements on what the input and output parses can be. If Control is an instance of Argument movement, then certain changes to the Theta Criterion will have to be made, and there will be consequent changes to how Argument movement behaves.
 
-In addition to the constraints imposed on Argument movement by these conditions, we have seen that there is a condition imposed directly on Argument movement, and other movement operations: the moved term can only be relocated to a position that c-commands its starting position. This condition is responsible for blocking (\ref{ex3:nonccoma}).
+In addition to the constraints imposed on Argument movement by these conditions, we have seen that there is a condition imposed directly on Argument movement, and other movement operations: the moved term can only be relocated to a position that c-commands its starting position. This condition is responsible for blocking~(\ref{ex3:nonccoma}).
 \begin{exe}
 \ex[*]{ \label{ex3:nonccoma} It was shown that Mari seems that pigs fly.}
 \end{exe}
-If Argument movement could move DPs to non-c-commanding positions, then (\ref{ex3:nonccoma}) should be able to have the derivation indicated in (\ref{ex3:nonccomad}).
+If Argument movement could move DPs to non-c-commanding positions, then (\ref{ex3:nonccoma}) should be able to have the derivation indicated in~(\ref{ex3:nonccomad}).
 \begin{exe}
 \ex \label{ex3:nonccomad} 
 \small
@@ -2374,7 +2381,7 @@ If Argument movement could move DPs to non-c-commanding positions, then (\ref{ex
 \draw[->,>=stealth', ultra thin, gray] (trace) to[out=south,in=south west] node[pos=0.75,xshift=10mm]{} (binder);
 \end{forest}
 \end{exe}
-The derivation satisfies every other condition we've discovered. The EPP is satisfied for both Specifier of IPs. The number of \mbox{$\theta$-roles} and arguments is the same, so the Theta Criterion is satisfied. And every argument stands as a sister to the term that assigns it a \mbox{$\theta$-role} at D-structure, and so the Projection Principle is satisfied as well. In particular, the argument \emph{Mari} stands as a sister to the verb \emph{shown} at D-structure, and there gets the object \mbox{$\theta$-role} from \emph{shown}. Because \emph{show} has been Passivized, however, it does not have an accusative Case to assign to \emph{Mari}, and so Argument movement must move this DP to a Case marked position. The Specifier of the finite IP that follows \emph{Mari} is such a Case marked position, and so movement to this position should satisfy the Case filter. If this position c-commanded the D-structure position of \emph{Mari}, every other condition would be satisfied and this sentence should be grammatical. It's the c-command requirement on Argument movement, then, that is responsible for preventing sentences such as~(\ref{ex3:nonccoma}). This can be appreciated by comparing the grammatical (\ref{ex3:nonccomb}), in which the c-command requirement is satisfied.
+The derivation satisfies every other condition we've discovered. The EPP is satisfied for both Specifier of IPs. The number of \mbox{$\theta$-roles} and arguments is the same, so the Theta Criterion is satisfied. And every argument stands as a sister to the term that assigns it a \mbox{$\theta$-role} at D-structure, and so the Projection Principle is satisfied as well. In particular, the argument \emph{Mari} stands as a sister to the verb \emph{show} at D-structure, and there gets the object \mbox{$\theta$-role} from \emph{show}. Because \emph{show} has been Passivized, however, it does not have an accusative Case to assign to \emph{Mari}, and so Argument movement must move this DP to a Case marked position. The Specifier of the finite IP that follows \emph{Mari} is such a Case marked position, and so movement to this position should satisfy the Case filter. If this position c-commandeds the D-structure position of \emph{Mari}, every other condition would be satisfied and this sentence should be grammatical. It's the c-command requirement on Argument movement, then, that is responsible for preventing sentences such as~(\ref{ex3:nonccoma}). This can be appreciated by comparing the grammatical (\ref{ex3:nonccomb}), in which the c-command requirement is satisfied.
 \begin{exe}
 \ex \label{ex3:nonccomb} Mari was shown that it seems that pigs fly.
 \small
@@ -2411,9 +2418,9 @@ The derivation satisfies every other condition we've discovered. The EPP is sati
 \end{forest}
 \end{exe}
 
-If \textsc{pro} is an argument DP, then we should expect that Argument movement will be responsible for fixing its position and, consequently, we should find a parallel pattern of grammatical and ungrammatical sentences that the successful or unsuccessful application of Argument movement is responsible for. In the case of overt DPs, the success of Argument movement hinges on being able to find an S-structure that satisfies the Case filter that can be produced from a grammatical D-structure through an application of Argument movement that satisfies the c-command requirement. In the case of \textsc{pro}, the grammatical sentences should be ones in which \textsc{pro} can reach the Specifier of an appropriate infinitival IP from its \mbox{$\theta$-marked} D-structure position by way of an application of Argument movement that satisfies the c-command requirement. 
+If \textsc{pro} is an argument DP, then we should expect that Argument movement will be responsible for fixing its position and, consequently, we should find a parallel pattern of grammatical and ungrammatical sentences that the successful or unsuccessful application of Argument movement is responsible for. In the case of overt DPs, the success of Argument movement hinges on being able to find an S-structure that satisfies the Case filter that can be produced from a grammatical D-structure through an application of Argument movement that satisfies the c-command requirement. In the case of \textsc{pro}, the grammatical sentences should be ones in which \textsc{pro} can reach the Specifier of an appropriate infinitival IP from its \mbox{$\theta$-marked} D-structure position by way of an application of Argument movement that satisfies the c-command requirement. There should be a match between the derivations that give rise to grammatical displacement of overt argument DPs and those that give rise to grammatical displacement of the covert argument~\textsc{pro}.
 
-This  match in grammaticality patterns shows up. The ungrammaticality of (\ref{ex3:nonccomapro}), for instance, parallels the ungrammaticality of (\ref{ex3:nonccoma}).
+This match in grammaticality patterns shows up. The ungrammaticality of (\ref{ex3:nonccomapro}), for instance, parallels the ungrammaticality of (\ref{ex3:nonccoma}).
 \begin{exe}
 \ex[*]{ \label{ex3:nonccomapro} It was shown to seem that pigs fly.}
 \end{exe}
@@ -2453,12 +2460,11 @@ If the infinitival clause in (\ref{ex3:nonccomapro}) is of the sort in which \te
 \draw[->,>=stealth', ultra thin, gray] (trace) to[out=south,in=south west,looseness=1] node[pos=0.75,xshift=-10mm]{} (binder);
 \end{forest}
 \end{exe}
-That this infinitive is of the kind that permits \textsc{pro} in its Specifier position is indicated by (\ref{ex3:noncomaproc}), which permits an arbitrary reading for the subject of its infinitive.
+That this infinitive is of the kind that permits \textsc{pro} in its Specifier position is indicated by (\ref{ex3:noncomaproc}), which permits an indefinite reading for the subject of its infinitive.
 \begin{exe}
 \ex \label{ex3:noncomaproc} Mari was shown how to fly.
 \end{exe}
 When the c-command requirement on Argument movement is obeyed, then examples parallel to (\ref{ex3:nonccomaprod}) are grammatical, as (\ref{ex3:noncomaprocd}) indicate.
-\pagebreak
 \begin{exe}
 \ex \label{ex3:noncomaprocd} To be shown how to fly is swell.
 \sn
@@ -2493,18 +2499,21 @@ When the c-command requirement on Argument movement is obeyed, then examples par
 \end{exe}
 Examples like these, then, suggest that the position of \textsc{pro} is controlled by the same set of constraints that we've seen determine the position of overt argument DPs. To the extent that this is true, it speaks on behalf of the existence of \textsc{pro}. If the ungrammaticality of sentences like (\ref{ex3:nonccoma}) are due to conditions on where DP arguments may appear in S-structures, and those conditions are mimicked by arguments which are semantically present but not spoken, then we should conclude that the syntactic position of those unspoken arguments matters. They must be present in the syntactic representation for that to hold.
 
-There is another condition on Argument movement of overt DPs that we can seek in the Argument movement of \textsc{pro}. This condition we have not yet encountered; it concerns how the Case filter is satisfied. It appears that DPs cannot be Argument moved from positions that are Case marked.\marginnote{This condition can be found in \citet{Chomsky:1981}, and for a more recent formulation: \citet{Chomsky:2000} and \citet{Chomsky:2001a}.}
+There is another condition on Argument movement of overt DPs that we can seek in the Argument movement of \textsc{pro}. This condition we have not yet encountered; it concerns how the Case filter is satisfied. It appears that DPs cannot be Argument moved from positions that are Case marked.%
+%
+\marginnote{This condition can be found in \citet{Chomsky:1981}, \citet{Chomsky:2000}, and \citet{Chomsky:2001a}.}%
+%
 \begin{exe}
 \ex \label{ex3:earlycase} If Argument movement moves something from position $\alpha$, then $\alpha$\ cannot be a Case-marked position.
 \end{exe}
-This condition is thought to be responsible for the ungrammaticality of~(\ref{ex3:earlyex1}).
+This condition could be responsible for the ungrammaticality of~(\ref{ex3:earlyex1}).
 \begin{exe}
 \ex[*]{ \label{ex3:earlyex1} Elena seems to that pigs fly.\\
 (\emph{compare:} It seems to Elena that pigs fly.)}
 \end{exe}
 The argument DP \emph{Elena} resides in its \mbox{$\theta$-marked} position, which is the complement position of \emph{to}, and from there moves into the Case marked Specifier of IP position, thereby producing a representation that satisfies the EPP. The D-structure and S-structure representations meet the well-formedness requirements that they need to meet, and the position that \emph{Elena} moves into c-commands the position it moves from. Even though it meets all the other requirements on a grammatical sentence, (\ref{ex3:earlyex1}) is ungrammatical because it violates (\ref{ex3:earlycase}). The position that \emph{Elena} resides in at D-structure is assigned accusative Case by \emph{to}, and (\ref{ex3:earlycase}) prohibits Argument movement from a Case-marked position.
 
-Another example whose ungrammaticality relies on (\ref{ex3:earlycase}) is (\ref{ex3:earlyex2}).
+Another example whose ungrammaticality relies on (\ref{ex3:earlycase}) is~(\ref{ex3:earlyex2}).
 \begin{exe}
 \ex[*]{ \label{ex3:earlyex2} Elena seems that is happy.}
 \end{exe}
@@ -2542,12 +2551,14 @@ The derivation that needs to be blocked here is shown in~(\ref{ex3:earlyex2d}).
 \draw[->,>=stealth', ultra thin, gray] (trace) to[out=south west,in=south,looseness=1] node[pos=0.75,xshift=-10mm]{} (binder);
 \end{forest}
 \end{exe}
-For this sentence to satisfy the EPP, it is necessary for Argument movement to bring \emph{Elena} into the Specifier of the embedded IP. But this position is assigned nominative Case by the finite I, and so movement from this position is prohibited by (\ref{ex3:earlycase}). There is consequently no way to derive (\ref{ex3:earlyex2}) that does not violate either the EPP or~(\ref{ex3:earlycase}).
+For this sentence to satisfy the EPP, it is necessary for Argument movement to bring \emph{Elena} into the Specifier of the embedded IP. But this position is assigned nominative Case by the finite \obar{I}, and so movement from this position is prohibited by (\ref{ex3:earlycase}). There is consequently no way to derive (\ref{ex3:earlyex2}) that does not violate either the EPP or~(\ref{ex3:earlycase}).
 
 There is another feature of the derivation in (\ref{ex3:earlyex2}) that might be responsible for its ungrammaticality. The argument has moved out of a CP in (\ref{ex3:earlyex2}), and this is the first example we have considered in which that is true. In grammatical examples of Argument Movement out of embedded clauses, the clauses have been infinitival IPs. There is some evidence that Argument Movement out of CPs is independently prevented, and so that could also be the source of the ungrammaticality of~(\ref{ex3:earlyex2}). That evidence comes from consideration of cases like (\ref{ex3:nofin1}).
+\medskip
+\begin{fullwidth}
 \begin{exe}
-% \raggedright
-	 \sn $\star$This fact seems that it is obvious. \textit{and} $\star$ This fact is possible for it to be obvious.
+\raggedright
+	 \sn $\star$This fact seems that it is obvious.\\ $\star$ This fact is possible for it to be obvious.
 	\ex \label{ex3:nofin1}
 	\small
 	\begin{forest}
@@ -2583,7 +2594,7 @@ There is another feature of the derivation in (\ref{ex3:earlyex2}) that might be
 	[IP
 		[DP [this fact, name=binder, roof]]
 		[\ibar{I}
-			[\obar{I} [be]]
+			[\obar{I} [pres]]
 			[VP [\ibar{V}
 				[\obar{V} [be]]
 				[AP [\ibar{A} 
@@ -2611,13 +2622,14 @@ There is another feature of the derivation in (\ref{ex3:earlyex2}) that might be
 	\draw[->,>=stealth', thin, gray] (trace) to[out=south,in=south,looseness=1.3] node[pos=0.75,xshift=10mm]{} (binder);
 	\end{forest}
 \end{exe}
-\vspace*{-40pt}
+\end{fullwidth}
+\vspace*{-100pt}
 On the face of it, these derivations should be grammatical. The D-structures violate the EPP and the Case filter, but both of these maladies are remedied by using Argument Movement to move into the Specifier of the largest IP. The fact that these examples are ungrammatical suggests that there must be something that prevents Argument Movement from applying in this way. Cases of Argument Movement out of CPs in English are not attested; (\ref{ex3:tensedS}) seems true. 
 \begin{exe}
 \raggedright
 	\ex \label{ex3:tensedS} If Argument Movement moves XP from position $\alpha$ to position $\beta$, then there cannot be a CP that dominates $\alpha$ but not~$\beta$.
 \end{exe}
-This constraint, along with (\ref{ex3:earlycase}), limit where Argument Movement can occur. 
+This constraint, along with (\ref{ex3:earlycase}), limits where Argument Movement can occur. 
 
 There are examples parallel to the ones supporting (\ref{ex3:tensedS}) and (\ref{ex3:earlycase}) that involve \textsc{pro}, and they too speak on behalf of the existence of \textsc{pro} and letting Argument movement play a role in positioning \textsc{pro}. Parallel to (\ref{ex3:earlyex1}) is (\ref{ex3:earlyex1pro}).
 \begin{exe}
@@ -2721,100 +2733,22 @@ We presently have two ways of determining whether a position is a Case-marked on
 	\ex[*]{She to sing is swell.}
 \end{xlist}
 \end{exe}
-From this, we might conclude that the positions \textsc{pro} resides in are not Case marked positions. This would explain why overt DPs cannot surface in this position: the Case filter would be violated if so. This is the conclusion reached in \emph{Lectures on Government and Binding}, and it informs most of the literature on \textsc{pro} from the 1980s and 1990s.
+From this, we might conclude that the positions \textsc{pro} resides in are not Case marked positions. This would explain why overt DPs cannot surface in this position: the Case filter would be violated if so. This is the conclusion reached in \emph{Lectures on Government and Binding}, and it informs most of the literature on \textsc{pro} from the 1980s and 1990s. On this view, Argument Movement of \textsc{pro} would never be forced by the Case-filter, but would instead only be forced by the~EPP.
 
-The second criterion gives a somewhat more mixed image. If the movement account of Control is correct, then the ban against moving from a Case-marked position allows us to deduce that the Specifier of the control infinitive that a controller moves from is not Case marked. So, for instance, we can conclude that the Specifier position of the infinitival complement to a verb like \emph{try} is not Case-marked if there is Argument movement of the sort indicated in (\ref{ex3:illcf}).
+The second criterion is also not useful because it is confounded with the condition that blocks Argument Movement out of CPs. We might conclude that the Specifier position of control infinitives are Case-marked from the ungrammaticality of~(\ref{ex3:illcf}).
 \begin{exe}
 \ex \label{ex3:illcf} \linkto Hotze \under tried [\CP [\IP \from{\ \ } to eat durian ]].
 \end{exe}
-If the infinitive that controllers move from is the same kind that can host \textsc{pro} in non-control environments, then the simplest assumption would be that the Specifier of these infinitives is not Case-marked when they host \textsc{pro} as well. So, for instance, if the infinitive clause that stands in the subject position of a Passivized \emph{try} is the same as that which stands as the object of an Active \emph{try}, as in (\ref{ex3:illcf2}), then the \textsc{pro} this infinitive contains is standing in a non-Case-marked position.
-\begin{exe}
-\ex \label{ex3:illcf2} [\CP [\IP \textsc{pro} to eat durian ]] shouldn't be tried.
-\end{exe}
+If the position that \textit{Hotze} moves from in (\ref{ex3:illcf}) is Case-marked, then the ungrammaticality of (\ref{ex3:illcf}) is expected. But Argument Movement of \textit{Hotze} in (\ref{ex3:illcf}) also violates the condition against moving out of a CP---\textit{Hotze} has moved out of the CP complement to \textit{try}. If control infinitives are CPs, then all instances of movement from the Specifier of a control IP will violate a condition against moving out of a CP. We will therefore not be able to use a ban against moving from Case-marked positions to determine whether the Specifiers of control infinites are Case-marked.
 
-On the other hand, if the movement account of Control is incorrect, then we cannot use the prohibition against movement from a Case-marked position to deduce that the subject position of a control infinitive is Case-marked. And there are examples whose ungrammaticality could be derived from this prohibition if the subject position of control infinitives are Case-marked. One of these is~(\ref{ex3:illcf3}).
-\begin{exe}
-\ex[*]{ \label{ex3:illcf3} \linkto Winnie \under was tried [\CP [\IP \from{\ \ } to eat durian ]].}
-\end{exe}
-If the prohibition against Argument movement from a Case-marked position is not responsible for the ungrammaticality of (\ref{ex3:illcf3}), then it's not clear why it should be bad. There is only one \mbox{$\theta$-role} for the argument \emph{Winnie}, and so the Theta Criterion is satisfied, as is the Case filter and the c-command restriction on movement. Indeed, the contrast between (\ref{ex3:illcf3}) and (\ref{ex3:illcf}) is problematic for the movement account of Control. The only relevant difference between these examples is the number of \mbox{$\theta$-roles} involved: in (\ref{ex3:illcf3}), Passive has removed \emph{try} of its external \mbox{$\theta$-role}, whereas in (\ref{ex3:illcf}) this \mbox{$\theta$-role} remains. The movement account of Control relies on an as yet undiscovered force that will allow Argument movement from a control infinitive into a \mbox{$\theta$-marked} position but prevent Argument movement from the same position that is not into a \mbox{$\theta$-marked} position. A theory of Control that makes it a special reading for \textsc{pro}, however, can make sense of this contrast with the tools at hand. Let the Specifier of a control infinitive be a Case-marked position, and everything follows. The Theta Criterion as well as the ban against movement from a Case-marked position will prevent Argument movement from a control infinitive into a \mbox{$\theta$-marked} position. The movement that is illustrated in (\ref{ex3:illcf}) will be blocked, and instead the subject of the embedded infinitival clause will be \textsc{pro}. The ban against Argument movement from a Case-marked position will continue to prevent Argument movement from a control infinitive even when that movement is not to another \mbox{$\theta$-marked} position, as in (\ref{ex3:illcf3}). 
-
-On this set of assumptions, then, what makes a control infinitive different from, say, the infinitival complement to a verb like \emph{believe} is how the Specifier of the infinitive is Case-marked. The subject position of the infinitive that follows \emph{believe} is accusative Case-marked by \emph{believe}, and so Argument movement is possible from this position when \emph{believe} is Passivized and thereby robbed of its accusative Case.\marginnote[-70pt]{Configurations like (\ref{ex3:believeill}) are called instances of ``exceptional Case-marking,'' or ``Raising to Object.'' The second name references an analysis of these cases that we will examine in the next chapter. There are a variety of ways in which this construction can manifest itself. The verb \emph{wager}, for instance, does not allow sentences like (\ref{ex3:believeill}a), but it does allow sentences like (\ref{ex3:believeill}b).
-\begin{exe}
-	\raggedright
-	\exi{i.}[*]{Bart wagered him to be good.}
-	\exi{ii.}[]{He was wagered to be good.}
-\end{exe}
-See \citet{Postal:1974} for a thorough examination of the kinds of constructions that verbs of this type allow.}
-\begin{exe}
-\ex \label{ex3:believeill} 
-\begin{xlist}
-	\ex Bart believed [\IP him to be happy ].
-	\ex He was believed [\IP to be happy ].
-\end{xlist}
-\end{exe}
-The S-structure parse for (\ref{ex3:believeill}a) is~(\ref{ex3:believeillt}).
-\begin{exe}
-	\raggedright
-	\ex \label{ex3:believeillt} 
-	\small
-	\begin{forest}
-	[IP
-		[DP [Bart, roof]]
-		[\ibar{I} 
-			[\obar{I} [past] ]
-			[VP [\ibar{V}
-				[\obar{V} [believe] ]
-				[IP
-					[DP [him, roof]]
-					[\ibar{I} 
-						[\obar{I} [to] ]
-						[VP [\ibar{V}
-							[\obar{V} [be] ]
-							[AP [\ibar{A} [\obar{A} [happy]]] ]
-						] ]
-					 ]
-				 ]
-			] ]
-		]
-	]
-	\end{forest}
-\end{exe}
-If the infinitival clause that is c-selected by \emph{believe} is an IP, then \emph{believe} will govern the Specifier of that IP and thereby be close enough to assign accusative Case to it.\marginnote[0pt]{Note, however, that \emph{believe} c-selects a CP \underline{finite} clause: \emph{She believed that pigs fly.}} If the correspondence between the IP/CP distinction and the clauses that can and can't house \textsc{pro} is correct, then the hypothesis that the infinitival complement of \emph{believe} is an IP, not a CP, will also explain why \textsc{pro} cannot appear in these infinitives.
-\begin{exe}
-	\raggedright
-	\ex[*]{\label{ex3:nop} Bart believed [\IP \textsc{pro} to be happy].}
-\end{exe}
-Unlike \emph{try}, then, passivizing \emph{believe} causes the position that \emph{him} resides in in (\ref{ex3:believeill}a) to no longer be Case marked, and this is why A Movement is possible.
-
-The subject position of the control infinitive following \emph{try}, by contrast, is Case marked by something other than \emph{try} and so Argument movement from that position will be blocked in both the Active and Passive versions of \emph{try}.
-\begin{exe}
-\ex \label{ex3:tryill} 
-\begin{xlist}
-	\ex[*]{\linkto Bart \under tried [\CP [\IP \from{\ \ } to be happy ]].}
-
-	\ex[*]{\linkto Bart \under was tried [\CP [\IP \from{\ \ } to be happy]].}
-\end{xlist}
-\end{exe}
-If we adopt this account, the subject position of control infinitives is Case-marked and since these are the positions that \textsc{pro} resides in, we can let \textsc{pro} be subject to the Case filter.
-
-What's mysterious under this account, though, is why overt DPs cannot stand in the subject position of control infinitives. If these positions are Case-marked, then we should expect not just \textsc{pro} to be able to reside in them; overt DPs should be able to as well. But, as we've seen, this is not possible; examples like (\ref{ex3:noill}) are ungrammatical.
-\begin{exe}
-\ex \label{ex3:noill} 
-\begin{xlist}
-	\ex[*]{She to sing is swell.}
-	\ex[*]{Elena tried her to sing.}
-\end{xlist}
-\end{exe}
-A popular solution to this problem is proposed in \citet{Chomsky:1993}. They suggest that the Specifier of a control infinitive is assigned a Case that only \textsc{pro} may bear. English, they speculate, has a fourth Case, one whose morphological manifestation only \textsc{pro} is capable of achieving. They call this the ``null Case.'' This would have the desired effect of blocking overt DPs from the subject position of control infinitives. It could also be made to derive the \textsc{pro} Restriction. If the only place that null Case is assigned is to the Specifiers of control IPs, and if we not only restrict null Case to \textsc{pro} but prevent \textsc{pro} from bearing any other Case, then the Case filter alone will properly segregate the positions of \textsc{pro} and overt DPs. Overt DPs will have to surface in a nominative, accusative or genitive Case-marked position, and \textsc{pro} will have to surface in a position marked with null Case. \citet{Martin:1992,Martin:2001} argues that the availability of null Case can be tied to the semantics of the infinitival \emph{to} that comes with control infinitives. He argues that the \emph{to} which heads control infinitives has an interpretation as a kind of tense, whereas the \emph{to} that heads the infinitives that \textsc{pro} cannot appear in does not have a tense interpretation. If correct, this would suggest that null Case is assigned under conditions rather like those that nominative Case is assigned. Nominative Case is assigned to the Specifier position of a finite \obar{I}; on Martin's view, null Case is assigned to the Specifier of another type of tense \obar{I}, the one that appears in control infinitives.
-
-There are problems with both the idea that there is a special Case reserved for \textsc{pro} and the view that this special Case is tied to a particular interpretation that distinguishes control infinitives from others. \citet{Pires:2001, Pires:2006}, \citet{Terzi:1992}, and \citet{Roussou:2001} (among others) have shown that the tensed interpretation Martin claims to correlate with the presence of \textsc{pro} doesn't. Therefore, the supposed Case that only \textsc{pro} can receive does not seem to be predictable from other properties of the infinitives it is alleged to be present in. Moreover, there is evidence that the subject position of control infinitives is capable of being assigned the normal Cases that can be borne by overt DPs. This evidence comes from Icelandic.
+It's helpful to, again, take a look at Icelandic. There is evidence that the subject position of control infinitives is capable of being assigned the normal Cases that can be borne by overt DPs in Icelandic.
 
 In Icelandic, floated quantifiers can be marked for Case and when they are, they have the same Case that the subjects they are related to do. In (\ref{ex3:icepro1}), for instance, the subject \emph{Str\'akarnir} (`the boys') is inflected for nominative Case, and so is the floated quantifier \emph{allir} (`all').
 \begin{exe}
 \ex \label{ex3:icepro1} \gll Str\'akarnir komust allir \'i sk\'ola. \\ {the boys.nom} got all.nom to school\\ `The boys all managed to get to school.'\\
 \hspace*{\fill} \citep[(6a): 331]{Sigurdhsson:1991}\hspace*{.5in}
 \end{exe}
-The rules of Case assignment differ interestingly from English. Sometimes, the DPs in Specifiers of finite IPs can appear in something other than nominative Case. This seems to depend on the verb involved. For instance, the subject argument of the verb \emph{vanta{\dh}i} (`lacked') appears in the accusative Case, and the subject argument of \emph{leiddist} (`bored') shows up in the dative Case. In these situations, a floated quantifier related to the subject will inflect for the Case that the subject bears. This is illustrated in (\ref{ex3:icepro2}).
+The rules of Case assignment differ interestingly from English. Sometimes, the DPs in Specifiers of finite IPs can appear in something other than nominative Case. This seems to depend on the verb involved. For instance, the subject argument of the verb \emph{vanta{\dh}i} (`lacked') appears in the accusative Case, and the subject argument of \emph{leiddist} (`bored') shows up in the dative Case. In these situations, a floated quantifier related to the subject will inflect for the Case that the subject bears. This is illustrated in~(\ref{ex3:icepro2}).
 \begin{exe}
 \ex \label{ex3:icepro2} 
 \begin{xlist}
@@ -2823,7 +2757,11 @@ The rules of Case assignment differ interestingly from English. Sometimes, the D
 \end{xlist}
 \hspace*{\fill} \citep[(6b,c): 331]{Sigurdhsson:1991}\hspace*{.5in}
 \end{exe}
-In Icelandic, then, we can tell what Case a subject DP has by looking at its floated quantifier; and subject arguments have a wider range of Case options than they do in English. We can use this feature of Icelandic to determine what Case, if any, \textsc{pro} bears. What we find is that \textsc{pro} seems able to bear whatever Case an overt DP would bear in that position.\marginnote[0pt]{But PRO is capable of bearing other Cases as well, and so they do not behave precisely like overt DPs in this regard.} The examples in (\ref{ex3:icepro3}) show this correspondence.
+In Icelandic, then, we can tell what Case a subject DP has by looking at its floated quantifier; and subject arguments have a wider range of Case options than they do in English. We can use this feature of Icelandic to determine what Case, if any, \textsc{pro} bears. What we find is that \textsc{pro} seems able to bear whatever Case an overt DP would bear in that position.%
+%
+\marginnote[0pt]{But PRO is capable of bearing other Cases as well, and so they do not behave precisely like overt DPs in this regard.}%
+%
+\ The examples in (\ref{ex3:icepro3}) show this correspondence.
 \begin{exe}
 \ex \label{ex3:icepro3} \gll Str\'akarnir vonast til \ldots \\ {the boys.nom} hope for \ldots\\ `the boys hope \ldots'
 \begin{xlist}
@@ -2835,9 +2773,9 @@ In Icelandic, then, we can tell what Case a subject DP has by looking at its flo
 \end{exe}
 The controller---\emph{Str\'akarnir} (`the boys')---is marked with nominative Case in each of these examples. But the quantifier floated in the control infinitive inflects in a way that depends on the verb of the infinitival clause. When the verb is the kind that makes its subject appear in the accusative or dative Case, in finite clauses, it makes the floated quantifier in the control infinitives inflect for the accusative or dative Case. If the match between the Case borne by a floated quantifier and the Case borne by the subject it is related to holds in infinitival clauses as well, then we can conclude from these examples that \textsc{pro} bears the nominative, accusative or dative Cases assigned to Specifiers of finite IP in Icelandic.
 
-Using null Case, then, to segregate \textsc{pro} from overt DPs does not seem attractive. The evidence we have does not suggest that \textsc{pro} and overt DPs differ with respect to the Cases they can bear. At present, it seems that the \textsc{pro} Restriction, and the ban against overt DPs in the subject position of control infinitives, must be sought elsewhere.
+The evidence we have does not suggest that \textsc{pro} and overt DPs differ with respect to the Cases they can bear in Icelandic. For Icelandic, then, it is sensible to conclude that the ``subjects'' of control infinitives bear Case in the same way that the corresponding overt DPs would in finite clauses. The syntax of control infinitives in Icelandic is very similar to control infinities in English. Both have the same type of evidence for the existence of \textsc{pro}, and its susceptibility to Argument Movement. And both have a similar range of interpretations for \textsc{pro}---either controlled or indefinite---in similar contexts. It's reasonable, I think, to conclude in the absence of English-internal evidence, that the positions \textsc{pro} occupies in English is also Case-marked. 
 
-\subsection{\textsc{pro} and Control: A Summary}
+\subsection{Infinitives: A Summary}
 
 The evidence we've reviewed in this section, and the explanations of it that we've entertained, are complex and open-ended. It might be useful to arrange in one place some of the conclusions we've reached and hypotheses we've looked at. 
 
@@ -2866,14 +2804,14 @@ So, putting these parts together, we have:% \enlargethispage*{22pt}
 \ex \label{ex3:summlist1} 
 \begin{xlist}
 	\ex There is a silent DP: \textsc{pro}.
-	\ex \textsc{pro} can get a semantic interpretation like that assigned to \emph{one}: this is called its ``arbitrary'' interpretation.
+	\ex \textsc{pro} can get a semantic interpretation like that assigned to \emph{one}: this is called its n indefinite'' interpretation.
 	\ex \textsc{pro} can only appear in the Specifiers of \textsc{pro}-infinitives.
 	\ex Overt DPs cannot appear in the Specifiers of \textsc{pro}-infinitives.
 	\ex \textsc{pro}-infinitives can be CPs. It's possible that they are always CPs.
 \end{xlist}
 \end{exe}
 
-We've also encountered infinitival clauses that do not contain a \textsc{pro} with an arbitrary reading, but instead have a silent subject that refers to the same thing that an argument spoken elsewhere does; (\ref{ex3:summ3}) is an example.
+We've also encountered infinitival clauses that do not contain a \textsc{pro} with an indefinite reading, but instead have a silent subject that refers to the same thing that an argument spoken elsewhere does; (\ref{ex3:summ3}) is an example.
 \begin{exe}
 \ex \label{ex3:summ3} Andre tried to sing.
 \end{exe}
@@ -2907,7 +2845,7 @@ On the second view, Control is a special meaning that \textsc{pro} is able to re
 \begin{exe}
 \ex \label{ex3:summlist3} If Control is found in \textsc{pro}-infinitives, then:
 \begin{xlist}
-	\ex \textsc{pro} cannot get an arbitrary reading in those contexts where Control is obligatory.
+	\ex \textsc{pro} cannot get an indefinite reading in those contexts where Control is obligatory.
 	\ex There is a semantic rule independent of Argument movement which gives the Control reading.
 	\ex If the Specifiers of \textsc{pro}-infinitives are Case-marked, then the ban against Argument movement from Case-marked positions can be used to account for the contrast between:
 	\begin{xlist}
